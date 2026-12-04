@@ -1,6 +1,6 @@
 # CMP6202 student dropout classification
 
-Editable coursework continuation of the student's notebook version (7). This is a draft for student review, not a submitted assessment or deployed warning system.
+This CMP6202 project compares Logistic Regression and Random Forest for classifying student dropout and graduation using enrolment and first-semester information. The notebook includes data checks, cross-validation, held-out evaluation and saved results. The findings are retrospective and do not establish a working early-warning service.
 
 ## Files
 
@@ -11,12 +11,11 @@ Editable coursework continuation of the student's notebook version (7). This is 
 - `certificates/`: five supplied Kaggle completion certificates, reproduced in report Appendix B.
 - `evidence/`: archived CV output tables, public source metadata and UCI comparison mappings.
 - `originals/CMP6202_Student_Dropout_Prediction (7).ipynb`: unchanged starting notebook; historical search code and outputs.
-- `CMP6202_Report_Draft.docx`: report in the supplied template, requiring personal completion.
-- `SUBMISSION_CHECKLIST.md`: outstanding decisions and evidence.
+
 
 ## Run
 
-Python **3.12.16** was used (`.python-version`). From this folder, create a virtual environment and install `requirements.txt`. Open the completed notebook using that environment and run cells in order. Google Colab can open the notebook after uploading/unzipping this folder and changing its working directory to it, but its runtime versions must match the frozen environment for the manifest guard to pass. It does not mount or write to Google Drive.
+Python **3.12.16** was used (`.python-version`) used; software versions are recorded in results/environment.json. From this folder, create a virtual environment and install `requirements.txt`. Open the completed notebook using that environment and run cells in order. Google Colab can open the notebook after uploading/unzipping this folder and changing its working directory to it, but its runtime versions must match the frozen environment for the manifest guard to pass. It does not mount or write to Google Drive.
 
 ```powershell
 python -m venv .venv
@@ -46,4 +45,4 @@ The UCI version has two additional grade predictors. All local rows correspond t
 
 Interpret as retrospective classification of known outcomes. No row-level withdrawal timestamps, prospective validation, external validation or demonstrated support intervention effect. Subgroup results are descriptive and small-group denominators matter. Historical library versions and original fitted model files were unavailable. Current versions are pinned and archived.
 
-Nothing has been published or submitted. A reflection draft and five supplied Kaggle completion certificates are included. Student review, ownership confirmation, ID, the manual declaration and the public repository URL remain outstanding.
+This public repository contains the technical coursework files and five course certificates. The written report, personal reflection and AI-use declaration are maintained separately for university submission.
