@@ -1,0 +1,7 @@
+Experiment,Model,train_f1_mean,f1_mean,f1_std,Generalisation gap
+Enrolment only,Dummy Classifier,0.0,0.0,0.0,0.0
+Enrolment only,Logistic Regression,0.6828,0.6363,0.0189,0.0465
+Enrolment only,Random Forest,0.9997,0.6137,0.0252,0.386
+First semester,Dummy Classifier,0.0,0.0,0.0,0.0
+First semester,Logistic Regression,0.8466,0.8207,0.0157,0.0258
+First semester,Random Forest,0.9997,0.8133,0.0259,0.1864

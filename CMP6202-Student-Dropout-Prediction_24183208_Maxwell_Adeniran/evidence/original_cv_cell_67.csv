@@ -1,0 +1,5 @@
+Model,Feature configuration,Mean F1,F1 standard deviation,Mean recall,Mean ROC-AUC
+Logistic Regression,With engineered features,0.8259,0.0165,0.825,0.9193
+Logistic Regression,Without engineered features,0.8258,0.0173,0.8268,0.9192
+Random Forest,With engineered features,0.8209,0.0191,0.7977,0.9209
+Random Forest,Without engineered features,0.8054,0.0171,0.7819,0.9094

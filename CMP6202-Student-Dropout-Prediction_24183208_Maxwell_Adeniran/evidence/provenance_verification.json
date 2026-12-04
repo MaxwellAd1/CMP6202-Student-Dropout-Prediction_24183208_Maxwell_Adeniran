@@ -1,0 +1,13 @@
+{
+  "source_url": "https://www.kaggle.com/datasets/thedevastator/higher-education-predictors-of-student-retention",
+  "dataset_id": 2780494,
+  "download_version_id_from_windows_metadata": 4802354,
+  "local_sha256": "ff327a7ed348140d42dd682df49e36331e2ca91ca41b8fb9ad911a4f5fba0f4e",
+  "files": [
+    {
+      "name": "dataset.csv",
+      "sha256": "ff327a7ed348140d42dd682df49e36331e2ca91ca41b8fb9ad911a4f5fba0f4e",
+      "identical_to_local": true
+    }
+  ]
+}

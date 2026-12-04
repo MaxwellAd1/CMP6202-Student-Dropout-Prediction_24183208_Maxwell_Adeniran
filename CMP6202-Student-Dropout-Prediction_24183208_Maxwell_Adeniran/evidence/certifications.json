@@ -1,0 +1,52 @@
+[
+  {
+    "holder": "Maxwell Adeniran",
+    "course": "Intro to Machine Learning",
+    "provider": "Kaggle",
+    "completion_date": "2026-12-03",
+    "evidence_file": "certificates/Maxwell Adeniran - Intro to Machine Learning.png",
+    "sha256": "307fee64e488c7cd1fa2b456013a692a102b845514cffd544c0d922b44a07df9",
+    "public_verification_url": null,
+    "verification_status": "Supplied certificate image inspected; no independent online provider verification performed."
+  },
+  {
+    "holder": "Maxwell Adeniran",
+    "course": "Intermediate Machine Learning",
+    "provider": "Kaggle",
+    "completion_date": "2026-12-03",
+    "evidence_file": "certificates/Maxwell Adeniran - Intermediate Machine Learning.png",
+    "sha256": "d17c1e5186cdb8ddf011f62d0604a9f613b31d0f6cb1f701d22f1f74603b7031",
+    "public_verification_url": null,
+    "verification_status": "Supplied certificate image inspected; no independent online provider verification performed."
+  },
+  {
+    "holder": "Maxwell Adeniran",
+    "course": "Feature Engineering",
+    "provider": "Kaggle",
+    "completion_date": "2026-12-03",
+    "evidence_file": "certificates/Maxwell Adeniran - Feature Engineering.png",
+    "sha256": "ce0505df4ff4dcfb3627115644f9f72d3ae4375175f2f7e1127160e3cc97cf57",
+    "public_verification_url": null,
+    "verification_status": "Supplied certificate image inspected; no independent online provider verification performed."
+  },
+  {
+    "holder": "Maxwell Adeniran",
+    "course": "Data Visualization",
+    "provider": "Kaggle",
+    "completion_date": "2026-12-04",
+    "evidence_file": "certificates/Maxwell Adeniran - Data Visualization.png",
+    "sha256": "a36c0108f8e193661bac0bdc99c68df98a86cc9ec50c2a88b523f6805de3a0fa",
+    "public_verification_url": null,
+    "verification_status": "Supplied certificate image inspected; no independent online provider verification performed."
+  },
+  {
+    "holder": "Maxwell Adeniran",
+    "course": "Machine Learning Explainability",
+    "provider": "Kaggle",
+    "completion_date": "2026-12-04",
+    "evidence_file": "certificates/Maxwell Adeniran - Machine Learning Explainability.png",
+    "sha256": "b38e0d2ea295b8cc6a4095039ea8e6686821ff9af8cdf267cdd1aa2aa8ae6a70",
+    "public_verification_url": null,
+    "verification_status": "Supplied certificate image inspected; no independent online provider verification performed."
+  }
+]

@@ -1,0 +1,8 @@
+{
+  "manifest_sha256": "cc617cccfb0cae2d547e5f36ffb9580819278cd46a14075faf683380dafbe12f",
+  "prediction_sha256": "183ad6d14d0af8ab24c3b020ae5029e1af4e6e494bba5fc25fec2e7f44b97625",
+  "completed_utc": "2026-12-02T23:52:15.403911+00:00",
+  "test_prediction_batches": 1,
+  "configurations_in_batch": 6,
+  "note": "No test-based tuning. Diagnostics must use cached predictions."
+}

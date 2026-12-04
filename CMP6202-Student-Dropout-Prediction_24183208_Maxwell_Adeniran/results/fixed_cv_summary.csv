@@ -1,0 +1,5 @@
+Experiment,Model,Best parameters,Validation F1,Training F1,F1 standard deviation,Untuned F1,F1 improvement,Generalisation gap
+Enrolment only,Logistic Regression,"{'model__C': 0.1, 'model__class_weight': 'balanced'}",0.670862973215852,0.6909050415379289,0.028613271476452293,0.6362935447878741,0.03456942842797783,0.02004206832207689
+Enrolment only,Random Forest,"{'model__n_estimators': 200, 'model__max_depth': 10, 'model__min_samples_leaf': 3, 'model__class_weight': 'balanced'}",0.6685343021437189,0.7367919763129486,0.03288691265117423,0.6136787487551107,0.05485555338860815,0.06825767416922968
+First semester,Logistic Regression,"{'model__C': 1, 'model__class_weight': 'balanced'}",0.8258925638689008,0.8493733424961916,0.016540148401207207,0.8207174889182671,0.005175074950633629,0.02348077862729081
+First semester,Random Forest,"{'model__n_estimators': 100, 'model__max_depth': None, 'model__min_samples_leaf': 3, 'model__class_weight': 'balanced'}",0.815371322061208,0.8917212818358392,0.01869262424433874,0.8133064405498596,0.0020648815113484265,0.07634995977463122

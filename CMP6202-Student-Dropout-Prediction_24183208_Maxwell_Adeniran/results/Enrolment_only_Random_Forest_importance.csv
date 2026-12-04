@@ -1,0 +1,212 @@
+transformed_feature,value,absolute_value
+numerical__Age at enrollment,0.14321218955226817,0.14321218955226817
+binary__Scholarship holder,0.14310521537907556,0.14310521537907556
+binary__Gender,0.07830234195045632,0.07830234195045632
+categorical__Application mode_1,0.05891920868009471,0.05891920868009471
+categorical__Course_12,0.05377456691229721,0.05377456691229721
+categorical__Application mode_12,0.05110579132111366,0.05110579132111366
+categorical__Course_7,0.027634941117698212,0.027634941117698212
+numerical__GDP,0.024056225942962594,0.024056225942962594
+numerical__Unemployment rate,0.02292438295716223,0.02292438295716223
+numerical__Inflation rate,0.01927977298731128,0.01927977298731128
+numerical__Application order,0.016314091724319208,0.016314091724319208
+categorical__Previous qualification_1,0.01575434779253647,0.01575434779253647
+categorical__Mother's qualification_19,0.01415978650354641,0.01415978650354641
+categorical__Course_16,0.013402838506120295,0.013402838506120295
+categorical__Course_10,0.012831825960414083,0.012831825960414083
+categorical__Mother's occupation_1,0.011523191223009877,0.011523191223009877
+binary__Displaced,0.010949458337796173,0.010949458337796173
+categorical__Course_17,0.009706324836911926,0.009706324836911926
+categorical__Course_3,0.008591667721182989,0.008591667721182989
+categorical__Application mode_4,0.008265126181241304,0.008265126181241304
+categorical__Marital status_1,0.007871381712452477,0.007871381712452477
+categorical__Father's qualification_28,0.007693064749557419,0.007693064749557419
+categorical__Mother's occupation_10,0.007471730417482856,0.007471730417482856
+categorical__Father's qualification_24,0.007410269465029192,0.007410269465029192
+categorical__Previous qualification_12,0.006940390007691703,0.006940390007691703
+categorical__Course_11,0.006608623720785205,0.006608623720785205
+categorical__Application mode_8,0.006562678857388975,0.006562678857388975
+categorical__Course_2,0.00654675170505661,0.00654675170505661
+categorical__Course_9,0.006520344568264612,0.006520344568264612
+categorical__Marital status_2,0.0063267390081515286,0.0063267390081515286
+categorical__Mother's qualification_22,0.006149501688152018,0.006149501688152018
+categorical__Course_5,0.005880867179062634,0.005880867179062634
+binary__Daytime/evening attendance,0.005764795571195988,0.005764795571195988
+categorical__Father's qualification_27,0.005699757064610653,0.005699757064610653
+categorical__Course_8,0.005641336687879607,0.005641336687879607
+categorical__Father's qualification_14,0.005543187865493706,0.005543187865493706
+categorical__Father's qualification_1,0.005472780131250752,0.005472780131250752
+categorical__Father's occupation_10,0.005398298696085494,0.005398298696085494
+categorical__Father's occupation_8,0.005288407976848372,0.005288407976848372
+categorical__Previous qualification_3,0.0051455086367256375,0.0051455086367256375
+categorical__Mother's occupation_5,0.0049689041346806136,0.0049689041346806136
+categorical__Father's occupation_1,0.004707250992707961,0.004707250992707961
+categorical__Mother's qualification_1,0.00459422490782942,0.00459422490782942
+categorical__Mother's occupation_6,0.004588851701872216,0.004588851701872216
+categorical__Mother's qualification_13,0.004582873132204174,0.004582873132204174
+categorical__Mother's qualification_23,0.004578268765595165,0.004578268765595165
+categorical__Mother's occupation_12,0.004461771884686331,0.004461771884686331
+categorical__Course_15,0.004356519998691968,0.004356519998691968
+categorical__Course_6,0.0042595733497467056,0.0042595733497467056
+categorical__Application mode_14,0.004186654318151124,0.004186654318151124
+categorical__Father's occupation_4,0.003975604622979625,0.003975604622979625
+categorical__Father's occupation_6,0.003811562629349529,0.003811562629349529
+categorical__Mother's qualification_3,0.003641168709453756,0.003641168709453756
+categorical__Father's occupation_7,0.003482898377651067,0.003482898377651067
+categorical__Father's occupation_12,0.0033623523293327333,0.0033623523293327333
+categorical__Course_14,0.003231392941396213,0.003231392941396213
+categorical__Father's occupation_5,0.0031141908089376107,0.0031141908089376107
+categorical__Father's occupation_9,0.003047270063402235,0.003047270063402235
+categorical__Mother's occupation_3,0.0029412556382172233,0.0029412556382172233
+categorical__Mother's occupation_4,0.002888199635833057,0.002888199635833057
+categorical__Father's occupation_3,0.0027714703882604458,0.0027714703882604458
+categorical__Father's occupation_11,0.0026871101918521253,0.0026871101918521253
+categorical__Mother's occupation_8,0.0026232401279401756,0.0026232401279401756
+categorical__Mother's occupation_7,0.002499966199622537,0.002499966199622537
+categorical__Father's qualification_3,0.002437218080709258,0.002437218080709258
+categorical__Course_4,0.002166000939757563,0.002166000939757563
+categorical__Father's occupation_2,0.002067453844264708,0.002067453844264708
+categorical__Application mode_9,0.002046651319578347,0.002046651319578347
+categorical__Application mode_17,0.001893214902786534,0.001893214902786534
+categorical__Marital status_4,0.0018778035619793961,0.0018778035619793961
+categorical__Application mode_7,0.0018513954633405509,0.0018513954633405509
+categorical__Previous qualification_16,0.0016362589425111017,0.0016362589425111017
+categorical__Previous qualification_14,0.0015962228894367736,0.0015962228894367736
+binary__International,0.0015481677708511538,0.0015481677708511538
+categorical__Application mode_15,0.0015254984592813104,0.0015254984592813104
+categorical__Application mode_13,0.0015009703071388603,0.0015009703071388603
+categorical__Previous qualification_9,0.0013041068565671676,0.0013041068565671676
+categorical__Nacionality_1,0.0012752027203323186,0.0012752027203323186
+categorical__Mother's qualification_10,0.0012302811968813159,0.0012302811968813159
+categorical__Mother's occupation_2,0.001113742928011463,0.001113742928011463
+categorical__Course_13,0.0011104062670126416,0.0011104062670126416
+categorical__Mother's qualification_4,0.0010956671967635315,0.0010956671967635315
+categorical__Mother's qualification_2,0.00106379325343867,0.00106379325343867
+categorical__Father's qualification_2,0.0009183804973777812,0.0009183804973777812
+categorical__Mother's occupation_29,0.0008451902835466659,0.0008451902835466659
+categorical__Previous qualification_15,0.0007927255015084017,0.0007927255015084017
+binary__Educational special needs,0.0006515967230526299,0.0006515967230526299
+categorical__Father's occupation_13,0.0005340086301393742,0.0005340086301393742
+categorical__Mother's occupation_13,0.0004981772538170537,0.0004981772538170537
+categorical__Nacionality_12,0.0004836571695726208,0.0004836571695726208
+categorical__Father's qualification_29,0.0004677935825002646,0.0004677935825002646
+categorical__Father's qualification_4,0.0004143149793059691,0.0004143149793059691
+categorical__Mother's occupation_9,0.00039899365151544494,0.00039899365151544494
+categorical__Application mode_6,0.00039043576305072483,0.00039043576305072483
+categorical__Nacionality_14,0.0003575835154148498,0.0003575835154148498
+categorical__Father's qualification_5,0.00035214138194093996,0.00035214138194093996
+categorical__Previous qualification_17,0.00030121134358765443,0.00030121134358765443
+categorical__Father's qualification_10,0.00028532161809474276,0.00028532161809474276
+categorical__Previous qualification_2,0.00027918494900722315,0.00027918494900722315
+categorical__Application mode_16,0.0002673948936164472,0.0002673948936164472
+categorical__Previous qualification_4,0.0002582460958744187,0.0002582460958744187
+categorical__Application mode_3,0.00025204429322015984,0.00025204429322015984
+categorical__Marital status_5,0.0002246603240164178,0.0002246603240164178
+categorical__Previous qualification_7,0.00021440585476182087,0.00021440585476182087
+categorical__Father's occupation_43,0.00018063167717972153,0.00018063167717972153
+categorical__Application mode_5,0.0001757323441548713,0.0001757323441548713
+categorical__Previous qualification_6,0.0001410418679424189,0.0001410418679424189
+categorical__Mother's qualification_7,0.00012897244739201464,0.00012897244739201464
+categorical__Mother's qualification_24,0.00010255928257378835,0.00010255928257378835
+categorical__Father's qualification_20,7.920153399757518e-05,7.920153399757518e-05
+categorical__Mother's qualification_6,7.683741535535175e-05,7.683741535535175e-05
+categorical__Father's occupation_29,6.690460036653331e-05,6.690460036653331e-05
+categorical__Father's qualification_7,6.151281831815405e-05,6.151281831815405e-05
+categorical__Nacionality_9,5.832918613354313e-05,5.832918613354313e-05
+categorical__Course_1,5.271619573957914e-05,5.271619573957914e-05
+categorical__Previous qualification_13,4.850430211909552e-05,4.850430211909552e-05
+categorical__Father's qualification_9,4.509597287328656e-05,4.509597287328656e-05
+categorical__Nacionality_10,3.7141764768207294e-05,3.7141764768207294e-05
+categorical__Mother's qualification_5,3.357011121692084e-05,3.357011121692084e-05
+categorical__Mother's occupation_20,2.9780942704872958e-05,2.9780942704872958e-05
+categorical__Father's qualification_30,1.828704591721829e-05,1.828704591721829e-05
+categorical__Mother's qualification_25,1.5460246712123215e-05,1.5460246712123215e-05
+categorical__Nacionality_3,7.907891892457122e-06,7.907891892457122e-06
+categorical__Mother's qualification_9,0.0,0.0
+categorical__Mother's qualification_8,0.0,0.0
+categorical__Nacionality_16,0.0,0.0
+categorical__Nacionality_15,0.0,0.0
+categorical__Nacionality_17,0.0,0.0
+categorical__Nacionality_18,0.0,0.0
+categorical__Previous qualification_8,0.0,0.0
+categorical__Previous qualification_11,0.0,0.0
+categorical__Application mode_18,0.0,0.0
+categorical__Previous qualification_5,0.0,0.0
+categorical__Application mode_2,0.0,0.0
+categorical__Application mode_10,0.0,0.0
+categorical__Marital status_3,0.0,0.0
+categorical__Marital status_6,0.0,0.0
+categorical__Nacionality_19,0.0,0.0
+categorical__Nacionality_21,0.0,0.0
+categorical__Nacionality_7,0.0,0.0
+categorical__Nacionality_6,0.0,0.0
+categorical__Nacionality_2,0.0,0.0
+categorical__Nacionality_4,0.0,0.0
+categorical__Nacionality_5,0.0,0.0
+categorical__Nacionality_11,0.0,0.0
+categorical__Father's qualification_11,0.0,0.0
+categorical__Father's qualification_8,0.0,0.0
+categorical__Mother's occupation_16,0.0,0.0
+categorical__Mother's occupation_15,0.0,0.0
+categorical__Mother's occupation_11,0.0,0.0
+categorical__Father's qualification_34,0.0,0.0
+categorical__Father's qualification_26,0.0,0.0
+categorical__Father's qualification_31,0.0,0.0
+categorical__Father's qualification_18,0.0,0.0
+categorical__Father's qualification_17,0.0,0.0
+categorical__Father's qualification_25,0.0,0.0
+categorical__Father's qualification_22,0.0,0.0
+categorical__Father's qualification_21,0.0,0.0
+categorical__Father's qualification_19,0.0,0.0
+categorical__Father's qualification_32,0.0,0.0
+categorical__Father's qualification_33,0.0,0.0
+categorical__Father's qualification_12,0.0,0.0
+categorical__Father's qualification_16,0.0,0.0
+categorical__Mother's qualification_27,0.0,0.0
+categorical__Mother's qualification_26,0.0,0.0
+categorical__Mother's qualification_21,0.0,0.0
+categorical__Mother's qualification_20,0.0,0.0
+categorical__Mother's qualification_15,0.0,0.0
+categorical__Mother's qualification_16,0.0,0.0
+categorical__Mother's qualification_17,0.0,0.0
+categorical__Mother's qualification_18,0.0,0.0
+categorical__Mother's qualification_11,0.0,0.0
+categorical__Father's qualification_6,0.0,0.0
+categorical__Mother's qualification_29,0.0,0.0
+categorical__Mother's qualification_28,0.0,0.0
+categorical__Mother's occupation_31,0.0,0.0
+categorical__Mother's occupation_32,0.0,0.0
+categorical__Mother's occupation_28,0.0,0.0
+categorical__Mother's occupation_22,0.0,0.0
+categorical__Father's occupation_20,0.0,0.0
+categorical__Father's occupation_18,0.0,0.0
+categorical__Father's occupation_17,0.0,0.0
+categorical__Father's occupation_16,0.0,0.0
+categorical__Father's occupation_15,0.0,0.0
+categorical__Mother's occupation_18,0.0,0.0
+categorical__Mother's occupation_19,0.0,0.0
+categorical__Mother's occupation_21,0.0,0.0
+categorical__Mother's occupation_25,0.0,0.0
+categorical__Mother's occupation_24,0.0,0.0
+categorical__Mother's occupation_23,0.0,0.0
+categorical__Mother's occupation_26,0.0,0.0
+categorical__Mother's occupation_30,0.0,0.0
+categorical__Father's occupation_21,0.0,0.0
+categorical__Father's occupation_23,0.0,0.0
+categorical__Father's occupation_22,0.0,0.0
+categorical__Father's occupation_40,0.0,0.0
+categorical__Father's occupation_39,0.0,0.0
+categorical__Father's occupation_38,0.0,0.0
+categorical__Father's occupation_37,0.0,0.0
+categorical__Father's occupation_36,0.0,0.0
+categorical__Father's occupation_35,0.0,0.0
+categorical__Father's occupation_33,0.0,0.0
+categorical__Father's occupation_32,0.0,0.0
+categorical__Father's occupation_30,0.0,0.0
+categorical__Father's occupation_28,0.0,0.0
+categorical__Father's occupation_27,0.0,0.0
+categorical__Father's occupation_26,0.0,0.0
+categorical__Father's occupation_45,0.0,0.0
+categorical__Father's occupation_41,0.0,0.0
+categorical__Father's occupation_42,0.0,0.0
+categorical__Father's occupation_44,0.0,0.0

@@ -1,0 +1,5 @@
+Experiment,Model,Best parameters,Validation F1,Training F1,F1 standard deviation
+Enrolment only,Logistic Regression,"{'model__C': 0.1, 'model__class_weight': 'bala...",0.670863,0.690905,0.028613
+Enrolment only,Random Forest,"{'model__class_weight': 'balanced', 'model__ma...",0.673182,0.737992,0.022736
+First semester,Logistic Regression,"{'model__C': 1, 'model__class_weight': 'balanc...",0.825893,0.849373,0.01654
+First semester,Random Forest,"{'model__class_weight': 'balanced', 'model__ma...",0.82088,0.889538,0.019081

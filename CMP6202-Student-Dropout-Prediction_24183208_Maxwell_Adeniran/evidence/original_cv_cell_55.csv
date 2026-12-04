@@ -1,0 +1,7 @@
+Experiment,Model,accuracy_mean,precision_mean,recall_mean,f1_mean,f1_std,roc_auc_mean,average_precision_mean
+First semester,Logistic Regression,0.8667,0.8665,0.7801,0.8207,0.0157,0.9194,0.9101
+First semester,Random Forest,0.8647,0.8825,0.7546,0.8133,0.0259,0.9191,0.9097
+Enrolment only,Logistic Regression,0.7321,0.679,0.5998,0.6363,0.0189,0.7939,0.7206
+Enrolment only,Random Forest,0.7259,0.6841,0.5576,0.6137,0.0252,0.7889,0.7011
+Enrolment only,Dummy Classifier,0.6085,0.0,0.0,0.0,0.0,0.5,0.3915
+First semester,Dummy Classifier,0.6085,0.0,0.0,0.0,0.0,0.5,0.3915

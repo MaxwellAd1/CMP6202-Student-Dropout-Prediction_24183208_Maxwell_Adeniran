@@ -1,0 +1,19 @@
+{
+  "status": "passed",
+  "checks": [
+    "dataset hash and dimensions",
+    "original stratified split counts",
+    "row disjointness and target exclusion",
+    "feature engineering bounds and index alignment",
+    "frozen configuration manifest",
+    "cached test prediction dimensions and labels",
+    "confusion matrix denominators",
+    "primary designation retained"
+  ],
+  "limitations": [
+    "Historical package versions unavailable",
+    "Individual withdrawal and feature timestamps unavailable",
+    "Kaggle CC0 versus upstream CC BY discrepancy",
+    "Student reflection/certifications/ownership and public GitHub link outstanding"
+  ]
+}
