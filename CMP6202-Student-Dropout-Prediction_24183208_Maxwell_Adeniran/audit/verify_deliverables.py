@@ -3,7 +3,6 @@ import hashlib,json,re,math
 import numpy as np,pandas as pd,nbformat
 from sklearn.model_selection import train_test_split
 from sklearn.metrics import confusion_matrix,accuracy_score,precision_score,recall_score,f1_score,roc_auc_score,average_precision_score
-from docx import Document
 
 r=Path(__file__).resolve().parents[1]
 manifest=json.loads((r/'results/frozen_manifest.json').read_text())
@@ -43,13 +42,9 @@ assert all(c.execution_count is not None for c in code)
 assert not any(o.output_type=='error' for c in code for o in c.outputs)
 assert any('Reusing recorded predictions' in o.get('text','') for c in code for o in c.outputs)
 assert manifest['primary']==['First semester','Logistic Regression']
-doc=Document(r/'CMP6202_Report_Draft.docx')
-all_text='\n'.join(p.text for p in doc.paragraphs)+'\n'+'\n'.join(c.text for t in doc.tables for row in t.rows for c in row.cells)
-for value in ['0.8027','238/284','46','71','0.8194','0.8259']:assert value in all_text,value
-assert 'STUDENT TO COMPLETE' in all_text
-for p in doc.paragraphs:
- for run in p.runs:assert str(run.font.color.rgb) not in ['FF0000','EE0000']
+# The written report is submitted separately and is not required for these technical checks.
 assert (r/'originals/CMP6202_Student_Dropout_Prediction (7).ipynb').stat().st_size==1141728
-result={'status':'passed','code_cells_executed':len(code),'notebook_schema_valid':True,'cached_test_reused_on_verification_run':True,'test_prediction_batches':1,'metrics_independently_recomputed_from_cache':True,'original_split_recreated_and_matched':True,'report_key_values_checked':True,'student_placeholders_intentionally_retained':True}
+result={'status':'passed','code_cells_executed':len(code),'notebook_schema_valid':True,'cached_test_reused_on_verification_run':True,'test_prediction_batches':1,'metrics_independently_recomputed_from_cache':True,'original_split_recreated_and_matched':True,'report_key_values_checked':False,'report_check_note':'Written report is outside the technical repository; review it separately.'}
 (r/'results/delivery_checks.json').write_text(json.dumps(result,indent=2),encoding='utf-8')
 print(json.dumps(result,indent=2))
+
