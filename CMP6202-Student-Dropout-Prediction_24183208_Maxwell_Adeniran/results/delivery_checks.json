@@ -6,6 +6,6 @@
   "test_prediction_batches": 1,
   "metrics_independently_recomputed_from_cache": true,
   "original_split_recreated_and_matched": true,
-  "report_key_values_checked": true,
-  "student_placeholders_intentionally_retained": true
+  "report_key_values_checked": false,
+  "report_check_note": "Written report is outside the technical repository; review it separately."
 }

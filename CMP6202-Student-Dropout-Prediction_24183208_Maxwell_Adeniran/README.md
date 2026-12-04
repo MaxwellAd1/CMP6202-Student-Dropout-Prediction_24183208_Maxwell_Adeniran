@@ -15,7 +15,7 @@ This CMP6202 project compares Logistic Regression and Random Forest for classify
 
 ## Run
 
-Python **3.12.16** was used; software versions are recorded in `results/environment.json. From this folder, create a virtual environment and install `requirements.txt`. Open the completed notebook using that environment and run cells in order. Google Colab can open the notebook after uploading/unzipping this folder and changing its working directory to it, but its runtime versions must match the frozen environment for the manifest guard to pass. It does not mount or write to Google Drive.
+Python **3.12.16** was used; software versions are recorded in `results/environment.json`. From this folder, create a virtual environment and install `requirements.txt`. Open the completed notebook using that environment and run cells in order. Google Colab can open the notebook after uploading/unzipping this folder and changing its working directory to it, but its runtime versions must match the frozen environment for the manifest guard to pass. It does not mount or write to Google Drive.
 
 ```powershell
 python -m venv .venv
